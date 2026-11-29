@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-27",
+ "updatedAt": "2026-11-29",
  "operators": [
   {
    "id": "pre",
@@ -212,7 +212,7 @@
     }
    ],
    "validFrom": "2025-12-01",
-   "verifiedAt": "2026-11-27"
+   "verifiedAt": "2026-11-29"
   },
   {
    "id": "cez",
@@ -348,7 +348,7 @@
     }
    ],
    "validFrom": "2026-11-01",
-   "verifiedAt": "2026-11-27"
+   "verifiedAt": "2026-11-29"
   },
   {
    "id": "eon",
@@ -583,7 +583,7 @@
     }
    ],
    "validFrom": "2026-06-18",
-   "verifiedAt": "2026-11-27"
+   "verifiedAt": "2026-11-29"
   },
   {
    "id": "innogy",
@@ -649,7 +649,7 @@
     }
    ],
    "validFrom": "2026-04-01",
-   "verifiedAt": "2026-11-27"
+   "verifiedAt": "2026-11-29"
   },
   {
    "id": "ionity",
@@ -771,7 +771,7 @@
     }
    ],
    "validFrom": "2026-07-01",
-   "verifiedAt": "2026-11-27"
+   "verifiedAt": "2026-11-29"
   },
   {
    "id": "tesla",
@@ -921,26 +921,30 @@
      "tier": "adhoc"
     }
    ],
-   "verifiedAt": "2026-11-24"
+   "verifiedAt": "2026-11-29"
   }
  ],
  "fuel": [
   {
    "id": "strop",
    "diesel": {
-    "p": 43.07
+    "p": 42.73
    },
    "kind": "cap",
    "name": "Cenový strop MF",
    "natural95": {
-    "p": 38.8
+    "p": 38.33
    },
-   "note": "Ministerstvo financí stanovuje denní maximální ceny běžného benzinu a nafty; regulace je vyhlášena od 1. do 30. 11. 2026. Poslední zjištěný strop platí pro 26. 11. 2026: 38,80 Kč/l (benzin) a 43,07 Kč/l (nafta), MF ho stanovilo 25. 11. 2026; strop pro 27. 11. 2026 se na stránce MF nepodařilo dohledat. Průměr v ČR podle CCS (ČTK, 20. 11. 2026): Natural 95 39,54 Kč/l, nafta 44,68 Kč/l.",
+   "note": "Ministerstvo financí stanovuje maximální přípustné ceny běžného benzinu a nafty; strop 38,33 Kč/l (benzin) a 42,73 Kč/l (nafta) stanovilo MF 27. 11. 2026 a platí od 28. do 30. 11. 2026. Podle ČTK (26. 11. 2026) a auto-mania.cz (24. 11. 2026) vláda regulaci prodloužila do konce prosince, na stránce MF to zatím uvedeno není. Průměr v ČR podle CCS (ČTK, 26. 11. 2026, data k 25. 11.): Natural 95 38,13 Kč/l, nafta 42,82 Kč/l.",
    "order": 0,
    "sources": [
     {
      "label": "MF ČR: maximální přípustné ceny",
      "url": "https://mf.gov.cz/cs/kontrola-a-regulace/cenova-regulace-a-kontrola/maximalni-pripustne-ceny-benzinu-a-nafty"
+    },
+    {
+     "label": "ČTK/České noviny: průměrné ceny podle CCS (26. 11. 2026)",
+     "url": "https://www.ceskenoviny.cz/zpravy/paliva-v-cr-v-tydnu-opet-zlevnila-prumerna-cena-benzinu-je-nejnizsi-od-brezna/2907035"
     },
     {
      "label": "ČTK/České noviny: průměrné ceny podle CCS a stropy na 21.–23. 11. (20. 11. 2026)",
@@ -949,25 +953,29 @@
     {
      "label": "Měšec.cz: vláda prodloužila regulaci do 30. 11. 2026",
      "url": "https://www.mesec.cz/aktuality/benzin-od-utery-zlevni-nafta-naopak-zdrazi-cenove-stropy-zustanou-i-v-listopadu/"
+    },
+    {
+     "label": "Auto-mania.cz: regulace prodloužena do konce roku (24. 11. 2026)",
+     "url": "https://auto-mania.cz/ceny-benzinu-a-nafty-v-listopadu-klesaly-ceska-vlada-presto-nechava-regulaci-v-platnosti-az-do-konce-roku/"
     }
    ],
-   "validFrom": "2026-11-26",
-   "validTo": "2026-11-26",
-   "verifiedAt": "2026-11-27"
+   "validFrom": "2026-11-28",
+   "validTo": "2026-11-30",
+   "verifiedAt": "2026-11-29"
   },
   {
    "id": "shell",
-   "asOf": "2026-11-24",
+   "asOf": "2026-11-29",
    "diesel": {
-    "p": 42.9,
-    "pMax": 43.9
+    "p": 40.9,
+    "pMax": 42.7
    },
    "name": "Shell",
    "natural95": {
-    "p": 37.9,
-    "pMax": 38.9
+    "p": 36.5,
+    "pMax": 37.9
    },
-   "note": "Rozpětí platných cen na 40 stanicích podle mBenzin.cz (nejčastěji 38,90 a 43,90 Kč/l), stav k 24. 11. 2026; 16 cen nafty nad stropem 44,01 Kč/l (44,30–45,20 Kč/l) je jako zastaralých vynecháno. Datum nahlášení jednotlivých cen stránka neuvádí, Shell oficiální ceník nezveřejňuje.",
+   "note": "Rozpětí platných cen na 40 stanicích podle mBenzin.cz (nejčastěji 37,50 Kč/l benzin a 41,90 Kč/l nafta), stav k 29. 11. 2026; všechny ceny jsou pod stropem 38,33/42,73 Kč/l. Datum nahlášení jednotlivých cen stránka neuvádí, Shell oficiální ceník nezveřejňuje.",
    "order": 1,
    "sources": [
     {
@@ -976,21 +984,21 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-11-24"
+   "verifiedAt": "2026-11-29"
   },
   {
    "id": "omv",
-   "asOf": "2026-11-24",
+   "asOf": "2026-11-29",
    "diesel": {
-    "p": 42.9,
-    "pMax": 43.9
+    "p": 41.5,
+    "pMax": 42.7
    },
    "name": "OMV",
    "natural95": {
-    "p": 38.2,
-    "pMax": 39.2
+    "p": 36.9,
+    "pMax": 37.9
    },
-   "note": "Rozpětí platných cen na 40 stanicích podle mBenzin.cz (nejčastěji 38,90 a 43,90 Kč/l), stav k 24. 11. 2026; 17 cen nafty nad stropem 44,01 Kč/l (44,20–44,90 Kč/l) je jako zastaralých vynecháno. Datum nahlášení jednotlivých cen stránka neuvádí, OMV oficiální ceník nezveřejňuje.",
+   "note": "Rozpětí platných cen na 40 stanicích podle mBenzin.cz (nejčastěji 37,90 Kč/l benzin a 42,30 Kč/l nafta), stav k 29. 11. 2026; jedna cena nafty nad stropem 42,73 Kč/l (42,90 Kč/l) je jako zastaralá vynechána. Datum nahlášení jednotlivých cen stránka neuvádí, OMV oficiální ceník nezveřejňuje.",
    "order": 2,
    "sources": [
     {
@@ -999,21 +1007,21 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-11-24"
+   "verifiedAt": "2026-11-29"
   },
   {
    "id": "orlen",
-   "asOf": "2026-11-24",
+   "asOf": "2026-11-29",
    "diesel": {
-    "p": 41.5,
-    "pMax": 43.9
+    "p": 40.5,
+    "pMax": 42.6
    },
    "name": "Orlen",
    "natural95": {
-    "p": 36.9,
-    "pMax": 38.3
+    "p": 35.5,
+    "pMax": 37.6
    },
-   "note": "Rozpětí platných cen na 40 stanicích podle mBenzin.cz (nejčastěji 36,90 Kč/l benzin a 41,90 nebo 42,90 Kč/l nafta), stav k 24. 11. 2026; tři ceny nafty nad stropem 44,01 Kč/l (44,50, 45,50 a 49,50 Kč/l) jsou jako zastaralé vynechány. Datum nahlášení jednotlivých cen stránka neuvádí, Orlen oficiální ceník nezveřejňuje.",
+   "note": "Rozpětí platných cen na 40 stanicích podle mBenzin.cz (nejčastěji 35,90 Kč/l benzin a 40,50 Kč/l nafta), stav k 29. 11. 2026; čtyři ceny nafty nad stropem 42,73 Kč/l (43,30, 43,70, 43,90 a 44,90 Kč/l) jsou jako zastaralé vynechány. Datum nahlášení jednotlivých cen stránka neuvádí, Orlen oficiální ceník nezveřejňuje.",
    "order": 3,
    "sources": [
     {
@@ -1022,7 +1030,7 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-11-24"
+   "verifiedAt": "2026-11-29"
   },
   {
    "id": "tankono",
@@ -1034,7 +1042,7 @@
    "natural95": {
     "p": 35.9
    },
-   "note": "Jednotná cena na všech stanicích sítě podle mBenzin.cz (46 stanic), ceník ověřen 26. 11. 2026; ceny jsou pod posledním známým stropem.",
+   "note": "Jednotná cena na všech stanicích sítě podle mBenzin.cz (46 stanic), ceník ověřen 26. 11. 2026; ceny jsou pod aktuálním stropem 38,33/42,73 Kč/l.",
    "order": 4,
    "sources": [
     {
@@ -1043,7 +1051,7 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-11-27"
+   "verifiedAt": "2026-11-29"
   },
   {
    "id": "eurooil",
@@ -1057,7 +1065,7 @@
     "p": 35.9,
     "pMax": 36.9
    },
-   "note": "Rozpětí cen na 40 stanicích podle mBenzin.cz (nejčastěji 36,60 Kč/l benzin a 41,50 Kč/l nafta), stav k 27. 11. 2026; všechny ceny jsou pod posledním známým stropem. Datum nahlášení jednotlivých cen stránka neuvádí.",
+   "note": "Rozpětí cen na 40 stanicích podle mBenzin.cz (nejčastěji 36,60 Kč/l benzin a 41,50 Kč/l nafta), stránka uvádí strop pro 27. 11. 2026, takže stav k 27. 11. 2026; všechny ceny jsou pod aktuálním stropem 38,33/42,73 Kč/l. Datum nahlášení jednotlivých cen stránka neuvádí.",
    "order": 5,
    "sources": [
     {
@@ -1066,7 +1074,7 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-11-27"
+   "verifiedAt": "2026-11-29"
   }
  ]
 }
