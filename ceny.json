@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-12-01",
  "operators": [
   {
    "id": "pre",
@@ -212,7 +212,7 @@
     }
    ],
    "validFrom": "2025-12-01",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-01"
   },
   {
    "id": "cez",
@@ -348,7 +348,7 @@
     }
    ],
    "validFrom": "2026-11-01",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-01"
   },
   {
    "id": "eon",
@@ -363,8 +363,8 @@
    "order": 3,
    "sources": [
     {
-     "label": "Ceník E.ON Drive od 18. 6. 2026 (PDF)",
-     "url": "https://www.eon-drive.cz/wp-content/uploads/2026/06/2606_Cenik-dobijeni-E.ON-Drive.pdf"
+     "label": "Ceník E.ON Drive od 1. 12. 2026 (PDF)",
+     "url": "https://www.eon-drive.cz/wp-content/uploads/2026/11/2612_Cenik-dobijeni-E.ON-Drive.pdf"
     }
    ],
    "status": "official",
@@ -582,8 +582,8 @@
      "tier": "free"
     }
    ],
-   "validFrom": "2026-06-18",
-   "verifiedAt": "2026-11-29"
+   "validFrom": "2026-12-01",
+   "verifiedAt": "2026-12-01"
   },
   {
    "id": "innogy",
@@ -649,7 +649,7 @@
     }
    ],
    "validFrom": "2026-04-01",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-01"
   },
   {
    "id": "ionity",
@@ -659,7 +659,7 @@
    "notes": [
     "Ionity uvádí minimální ceny; na konkrétní stanici může být cena vyšší.",
     "Platba bez registrace stojí od 1. 7. 2026 podle stanice až 22,68 Kč/kWh.",
-    "Roční tarify Motion 365 a Power 365 se platí jednorázově na 12 měsíců bez automatického obnovení; web k 23. 11. 2026 u nich zobrazuje i snížené ceny 1 170 Kč a 2 550 Kč za rok."
+    "Roční tarify Motion 365 a Power 365 se platí jednorázově na 12 měsíců bez automatického obnovení; web k 1. 12. 2026 u nich zobrazuje i snížené ceny 1 170 Kč a 2 550 Kč za rok."
    ],
    "order": 5,
    "sources": [
@@ -740,7 +740,7 @@
      "feePeriod": "rok",
      "id": "motion365",
      "name": "Motion 365",
-     "note": "web Ionity k 23. 11. 2026 uvádí vedle ceny 1 420 Kč/rok také sníženou cenu 1 170 Kč/rok",
+     "note": "web Ionity k 1. 12. 2026 uvádí vedle ceny 1 420 Kč/rok také sníženou cenu 1 170 Kč/rok",
      "rates": [
       {
        "band": "HPC stanice",
@@ -757,7 +757,7 @@
      "feePeriod": "rok",
      "id": "power365",
      "name": "Power 365",
-     "note": "web Ionity k 23. 11. 2026 uvádí vedle ceny 3 050 Kč/rok také sníženou cenu 2 550 Kč/rok",
+     "note": "web Ionity k 1. 12. 2026 uvádí vedle ceny 3 050 Kč/rok také sníženou cenu 2 550 Kč/rok",
      "rates": [
       {
        "band": "HPC stanice",
@@ -771,7 +771,7 @@
     }
    ],
    "validFrom": "2026-07-01",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-01"
   },
   {
    "id": "tesla",
@@ -928,14 +928,14 @@
   {
    "id": "strop",
    "diesel": {
-    "p": 42.73
+    "p": 42.97
    },
    "kind": "cap",
    "name": "Cenový strop MF",
    "natural95": {
-    "p": 38.33
+    "p": 38.36
    },
-   "note": "Ministerstvo financí stanovuje maximální přípustné ceny běžného benzinu a nafty; strop 38,33 Kč/l (benzin) a 42,73 Kč/l (nafta) stanovilo MF 27. 11. 2026 a platí od 28. do 30. 11. 2026. Podle ČTK (26. 11. 2026) a auto-mania.cz (24. 11. 2026) vláda regulaci prodloužila do konce prosince, na stránce MF to zatím uvedeno není. Průměr v ČR podle CCS (ČTK, 26. 11. 2026, data k 25. 11.): Natural 95 38,13 Kč/l, nafta 42,82 Kč/l.",
+   "note": "Ministerstvo financí stanovilo 30. 11. 2026 maximální přípustné ceny na 1. 12. 2026: 38,36 Kč/l (benzin) a 42,97 Kč/l (nafta). Podle rozhodnutí vlády z 23. 11. 2026 regulace trvá od 1. do 31. 12. 2026, maximální marže je 2,50 Kč/l. Průměr v ČR podle CCS (ČTK, 26. 11. 2026, data k 25. 11.): Natural 95 38,13 Kč/l, nafta 42,82 Kč/l.",
    "order": 0,
    "sources": [
     {
@@ -959,9 +959,9 @@
      "url": "https://auto-mania.cz/ceny-benzinu-a-nafty-v-listopadu-klesaly-ceska-vlada-presto-nechava-regulaci-v-platnosti-az-do-konce-roku/"
     }
    ],
-   "validFrom": "2026-11-28",
-   "validTo": "2026-11-30",
-   "verifiedAt": "2026-11-29"
+   "validFrom": "2026-12-01",
+   "validTo": "2026-12-01",
+   "verifiedAt": "2026-12-01"
   },
   {
    "id": "shell",
@@ -975,7 +975,7 @@
     "p": 36.5,
     "pMax": 37.9
    },
-   "note": "Rozpětí platných cen na 40 stanicích podle mBenzin.cz (nejčastěji 37,50 Kč/l benzin a 41,90 Kč/l nafta), stav k 29. 11. 2026; všechny ceny jsou pod stropem 38,33/42,73 Kč/l. Datum nahlášení jednotlivých cen stránka neuvádí, Shell oficiální ceník nezveřejňuje.",
+   "note": "Rozpětí platných cen na 40 stanicích podle mBenzin.cz (nejčastěji 37,50 Kč/l benzin a 41,90 Kč/l nafta), stav k 29. 11. 2026; všechny ceny jsou pod stropem 38,36/42,97 Kč/l. Datum nahlášení jednotlivých cen stránka neuvádí, Shell oficiální ceník nezveřejňuje.",
    "order": 1,
    "sources": [
     {
@@ -984,21 +984,21 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-01"
   },
   {
    "id": "omv",
-   "asOf": "2026-11-29",
+   "asOf": "2026-12-01",
    "diesel": {
     "p": 41.5,
-    "pMax": 42.7
+    "pMax": 42.9
    },
    "name": "OMV",
    "natural95": {
     "p": 36.9,
     "pMax": 37.9
    },
-   "note": "Rozpětí platných cen na 40 stanicích podle mBenzin.cz (nejčastěji 37,90 Kč/l benzin a 42,30 Kč/l nafta), stav k 29. 11. 2026; jedna cena nafty nad stropem 42,73 Kč/l (42,90 Kč/l) je jako zastaralá vynechána. Datum nahlášení jednotlivých cen stránka neuvádí, OMV oficiální ceník nezveřejňuje.",
+   "note": "Rozpětí platných cen na 40 stanicích podle mBenzin.cz (nejčastěji 37,50 a 37,70 Kč/l benzin a 41,90 Kč/l nafta), stav k 1. 12. 2026; všechny ceny jsou pod stropem 38,36/42,97 Kč/l. Datum nahlášení jednotlivých cen stránka neuvádí, OMV oficiální ceník nezveřejňuje.",
    "order": 2,
    "sources": [
     {
@@ -1007,7 +1007,7 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-01"
   },
   {
    "id": "orlen",
@@ -1019,9 +1019,9 @@
    "name": "Orlen",
    "natural95": {
     "p": 35.5,
-    "pMax": 37.6
+    "pMax": 37.5
    },
-   "note": "Rozpětí platných cen na 40 stanicích podle mBenzin.cz (nejčastěji 35,90 Kč/l benzin a 40,50 Kč/l nafta), stav k 29. 11. 2026; čtyři ceny nafty nad stropem 42,73 Kč/l (43,30, 43,70, 43,90 a 44,90 Kč/l) jsou jako zastaralé vynechány. Datum nahlášení jednotlivých cen stránka neuvádí, Orlen oficiální ceník nezveřejňuje.",
+   "note": "Rozpětí platných cen na 40 stanicích podle mBenzin.cz (nejčastěji 35,90 Kč/l benzin a 40,50 Kč/l nafta), stav k 29. 11. 2026 (podle stropu uvedeného na stránce); šest cen nafty nad stropem 42,97 Kč/l (43,30, 43,70, 43,90, 44,50, 44,90 a 48,90 Kč/l) je jako zastaralé vynecháno. Datum nahlášení jednotlivých cen stránka neuvádí, Orlen oficiální ceník nezveřejňuje.",
    "order": 3,
    "sources": [
     {
@@ -1030,7 +1030,7 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-01"
   },
   {
    "id": "tankono",
@@ -1042,7 +1042,7 @@
    "natural95": {
     "p": 35.9
    },
-   "note": "Jednotná cena na všech stanicích sítě podle mBenzin.cz (46 stanic), ceník ověřen 26. 11. 2026; ceny jsou pod aktuálním stropem 38,33/42,73 Kč/l.",
+   "note": "Jednotná cena na všech stanicích sítě podle mBenzin.cz (46 stanic), ceník ověřen 26. 11. 2026; ceny jsou pod aktuálním stropem 38,36/42,97 Kč/l.",
    "order": 4,
    "sources": [
     {
@@ -1051,7 +1051,7 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-01"
   },
   {
    "id": "eurooil",
@@ -1065,7 +1065,7 @@
     "p": 35.9,
     "pMax": 36.9
    },
-   "note": "Rozpětí cen na 40 stanicích podle mBenzin.cz (nejčastěji 36,60 Kč/l benzin a 41,50 Kč/l nafta), stránka uvádí strop pro 27. 11. 2026, takže stav k 27. 11. 2026; všechny ceny jsou pod aktuálním stropem 38,33/42,73 Kč/l. Datum nahlášení jednotlivých cen stránka neuvádí.",
+   "note": "Rozpětí cen na 40 stanicích podle mBenzin.cz (nejčastěji 36,60 Kč/l benzin a 41,50 Kč/l nafta), stránka uvádí strop pro 27. 11. 2026, takže stav k 27. 11. 2026; všechny ceny jsou pod aktuálním stropem 38,36/42,97 Kč/l. Datum nahlášení jednotlivých cen stránka neuvádí.",
    "order": 5,
    "sources": [
     {
@@ -1074,7 +1074,7 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-11-29"
+   "verifiedAt": "2026-12-01"
   }
  ]
 }
