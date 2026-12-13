@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-13",
  "operators": [
   {
    "id": "pre",
@@ -348,7 +348,7 @@
     }
    ],
    "validFrom": "2026-11-01",
-   "verifiedAt": "2026-12-11"
+   "verifiedAt": "2026-12-13"
   },
   {
    "id": "eon",
@@ -969,7 +969,7 @@
    ],
    "validFrom": "2026-12-12",
    "validTo": "2026-12-14",
-   "verifiedAt": "2026-12-12"
+   "verifiedAt": "2026-12-13"
   },
   {
    "id": "shell",
