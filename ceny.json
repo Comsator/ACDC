@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15",
+ "updatedAt": "2026-12-16",
  "operators": [
   {
    "id": "pre",
@@ -212,7 +212,7 @@
     }
    ],
    "validFrom": "2025-12-01",
-   "verifiedAt": "2026-12-15"
+   "verifiedAt": "2026-12-16"
   },
   {
    "id": "cez",
@@ -222,7 +222,8 @@
     "Pásma se řídí výkonem stanice: do 49 kW, do 149 kW a od 150 kW.",
     "Obsazení stanice 2 Kč/min od 481. minuty (do 49 kW), 91. minuty (do 149 kW) nebo 46. minuty (od 150 kW), případně od 11. minuty po ukončení dobíjení.",
     "Pro registrované zákazníky platí ceník futurego od 1. 11. 2026, pro jednorázové dobíjení nový ceník od 3. 11. 2026; ceny všech tarifů i pásem zůstaly stejné jako v předchozích cenících.",
-    "Při jednorázovém dobíjení se na platební kartě blokuje 1 500 Kč; nevyužitá částka se uvolní nejpozději 5. pracovní den."
+    "Při jednorázovém dobíjení se na platební kartě blokuje 1 500 Kč; nevyužitá částka se uvolní nejpozději 5. pracovní den.",
+    "Od 1. 1. 2027 platí nové ceníky futurego s vyššími cenami, například Basic 11/14/17 Kč/kWh a jednorázově 13/18/24 Kč/kWh (pásma do 49, do 149 a od 150 kW); do konce roku 2026 platí ceny v tabulce."
    ],
    "order": 2,
    "sources": [
@@ -237,6 +238,14 @@
     {
      "label": "Ceník jednorázového dobíjení od 3. 11. 2026 (PDF)",
      "url": "https://futurego.cz/webpublic/file/edee/futurego/prilohy/smlouvy/cenik_elektromobilita_jednorazove-dobijeni_cz_10_2026.pdf"
+    },
+    {
+     "label": "Ceník futurego pro registrované od 1. 1. 2027 (PDF)",
+     "url": "https://futurego.cz/webpublic/file/edee/futurego/prilohy/smlouvy/cenik_elektromobilita_1_2027_cz.pdf"
+    },
+    {
+     "label": "Ceník jednorázového dobíjení od 1. 1. 2027 (PDF)",
+     "url": "https://futurego.cz/webpublic/file/edee/futurego/prilohy/smlouvy/cenik_elektromobilita_jednorazove-dobijeni_cz_1_2027.pdf"
     }
    ],
    "status": "official",
@@ -348,7 +357,7 @@
     }
    ],
    "validFrom": "2026-11-01",
-   "verifiedAt": "2026-12-15"
+   "verifiedAt": "2026-12-16"
   },
   {
    "id": "eon",
@@ -583,7 +592,7 @@
     }
    ],
    "validFrom": "2026-12-01",
-   "verifiedAt": "2026-12-14"
+   "verifiedAt": "2026-12-16"
   },
   {
    "id": "innogy",
@@ -649,7 +658,7 @@
     }
    ],
    "validFrom": "2026-04-01",
-   "verifiedAt": "2026-12-15"
+   "verifiedAt": "2026-12-16"
   },
   {
    "id": "ionity",
@@ -771,7 +780,7 @@
     }
    ],
    "validFrom": "2026-07-01",
-   "verifiedAt": "2026-12-15"
+   "verifiedAt": "2026-12-16"
   },
   {
    "id": "tesla",
@@ -880,7 +889,7 @@
      "tier": "paid"
     }
    ],
-   "verifiedAt": "2026-11-27"
+   "verifiedAt": "2026-12-16"
   },
   {
    "id": "shell",
@@ -921,21 +930,21 @@
      "tier": "adhoc"
     }
    ],
-   "verifiedAt": "2026-12-15"
+   "verifiedAt": "2026-12-16"
   }
  ],
  "fuel": [
   {
    "id": "strop",
    "diesel": {
-    "p": 40.98
+    "p": 40.62
    },
    "kind": "cap",
    "name": "Cenový strop MF",
    "natural95": {
-    "p": 39.36
+    "p": 39.13
    },
-   "note": "Ministerstvo financí stanovilo maximální přípustné ceny platné 15. 12. 2026: 39,36 Kč/l (benzin) a 40,98 Kč/l (nafta). Podle rozhodnutí vlády regulace trvá do 31. 12. 2026, maximální marže je 2,50 Kč/l. Průměr v ČR podle CCS (ČTK, 10. 12. 2026): Natural 95 37,83 Kč/l, nafta 41,33 Kč/l.",
+   "note": "Ministerstvo financí stanovilo maximální přípustné ceny platné 16. 12. 2026: 39,13 Kč/l (benzin) a 40,62 Kč/l (nafta). Podle rozhodnutí vlády regulace trvá do 31. 12. 2026, maximální marže je 2,50 Kč/l. Průměr v ČR podle CCS (ČTK, 10. 12. 2026): Natural 95 37,83 Kč/l, nafta 41,33 Kč/l.",
    "order": 0,
    "sources": [
     {
@@ -945,6 +954,10 @@
     {
      "label": "ČTK/České noviny: maximální ceny na víkend a pondělí a průměr CCS (11. 12. 2026)",
      "url": "https://www.ceskenoviny.cz/zpravy/2912031"
+    },
+    {
+     "label": "ČTK/České noviny: nové stropy od 16. 12. 2026 (15. 12. 2026)",
+     "url": "https://www.ceskenoviny.cz/zpravy/cenove-stropy-na-paliva-v-utery-klesnou-nafta-bude-po-delsi-dobe-pod-41-kc/2915416"
     },
     {
      "label": "ČTK/České noviny: průměrné ceny podle CCS (3. 12. 2026)",
@@ -967,22 +980,22 @@
      "url": "https://auto-mania.cz/ceny-benzinu-a-nafty-v-listopadu-klesaly-ceska-vlada-presto-nechava-regulaci-v-platnosti-az-do-konce-roku/"
     }
    ],
-   "validFrom": "2026-12-15",
-   "validTo": "2026-12-15",
-   "verifiedAt": "2026-12-15"
+   "validFrom": "2026-12-16",
+   "validTo": "2026-12-16",
+   "verifiedAt": "2026-12-16"
   },
   {
    "id": "shell",
    "diesel": {
     "p": 39.5,
-    "pMax": 40.9
+    "pMax": 40.5
    },
    "name": "Shell",
    "natural95": {
     "p": 36.9,
     "pMax": 37.9
    },
-   "note": "Rozpětí cen na 40 stanicích Shell uvedených na mBenzin.cz, stav k 15. 12. 2026 (nejčastěji 37,90 Kč/l benzin a 40,90 Kč/l nafta); ceny nafty nad dnešním stropem (40,98 Kč/l) jsou vynechány. Jde o výběr stanic, ne o úplný přehled sítě; Shell oficiální ceník nezveřejňuje.",
+   "note": "Rozpětí cen na 40 stanicích Shell uvedených na mBenzin.cz, stav k 15. 12. 2026 (nejčastěji 37,90 Kč/l benzin); ceny nafty nad dnešním stropem (40,62 Kč/l) jsou vynechány. Jde o výběr stanic, ne o úplný přehled sítě; Shell oficiální ceník nezveřejňuje.",
    "order": 1,
    "sources": [
     {
@@ -991,21 +1004,21 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-12-15",
+   "verifiedAt": "2026-12-16",
    "asOf": "2026-12-15"
   },
   {
    "id": "omv",
    "diesel": {
     "p": 40.29,
-    "pMax": 40.9
+    "pMax": 40.5
    },
    "name": "OMV",
    "natural95": {
     "p": 37.29,
     "pMax": 38.5
    },
-   "note": "Rozpětí cen na 40 stanicích OMV uvedených na mBenzin.cz, stav k 12. 12. 2026 (nejčastěji 37,90 Kč/l benzin a 40,90 Kč/l nafta); ceny nafty nad dnešním stropem (40,98 Kč/l) jsou vynechány. Jde o výběr stanic, ne o úplný přehled sítě; OMV oficiální ceník nezveřejňuje.",
+   "note": "Rozpětí cen na 40 stanicích OMV uvedených na mBenzin.cz, stav k 12. 12. 2026 (nejčastěji 37,90 Kč/l benzin); ceny nafty nad dnešním stropem (40,62 Kč/l) jsou vynechány. Jde o výběr stanic, ne o úplný přehled sítě; OMV oficiální ceník nezveřejňuje.",
    "order": 2,
    "sources": [
     {
@@ -1014,7 +1027,7 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-12-15",
+   "verifiedAt": "2026-12-16",
    "asOf": "2026-12-12"
   },
   {
@@ -1029,7 +1042,7 @@
     "p": 35.5,
     "pMax": 37.5
    },
-   "note": "Rozpětí cen na 40 stanicích Orlen z uvedených na mBenzin.cz, stav k 15. 12. 2026 (nejčastěji 36,50 Kč/l benzin a 38,90 Kč/l nafta); ceny nafty nad dnešním stropem (40,98 Kč/l) jsou vynechány. Jde o výběr stanic, ne o úplný přehled sítě; Orlen oficiální ceník nezveřejňuje.",
+   "note": "Rozpětí cen na 40 stanicích Orlen z uvedených na mBenzin.cz, stav k 15. 12. 2026 (nejčastěji 36,50 Kč/l benzin a 38,90 Kč/l nafta); ceny nafty nad dnešním stropem (40,62 Kč/l) jsou vynechány. Jde o výběr stanic, ne o úplný přehled sítě; Orlen oficiální ceník nezveřejňuje.",
    "order": 3,
    "sources": [
     {
@@ -1042,18 +1055,18 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-12-15"
+   "verifiedAt": "2026-12-16"
   },
   {
    "id": "tankono",
    "diesel": {
-    "p": 38.5
+    "p": 37.9
    },
    "name": "Tank ONO",
    "natural95": {
-    "p": 36.5
+    "p": 35.9
    },
-   "note": "Jednotná cena na všech 46 stanicích Tank ONO podle mBenzin.cz, ověřeno 15. 12. 2026. Tank ONO oficiální ceník nezveřejňuje.",
+   "note": "Jednotná cena na všech 46 stanicích Tank ONO podle mBenzin.cz, ověřeno 16. 12. 2026. Tank ONO oficiální ceník nezveřejňuje.",
    "order": 4,
    "sources": [
     {
@@ -1062,12 +1075,12 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-12-15",
-   "asOf": "2026-12-15"
+   "verifiedAt": "2026-12-16",
+   "asOf": "2026-12-16"
   },
   {
    "id": "eurooil",
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-16",
    "diesel": {
     "p": 38.9,
     "pMax": 40.5
@@ -1077,7 +1090,7 @@
     "p": 35.9,
     "pMax": 36.9
    },
-   "note": "Rozpětí cen na 40 stanicích EuroOil uvedených na mBenzin.cz, stav k 15. 12. 2026 (nejčastěji 36,90 Kč/l benzin a 39,50 a 39,90 Kč/l nafta); ceny nafty nad dnešním stropem (40,98 Kč/l) jsou vynechány. Jde o výběr stanic, ne o úplný přehled sítě. EuroOil oficiální ceník nezveřejňuje.",
+   "note": "Rozpětí cen na 40 stanicích EuroOil uvedených na mBenzin.cz, stav k 16. 12. 2026 (nejčastěji 36,90 Kč/l benzin a 39,50 Kč/l nafta); ceny nafty nad dnešním stropem (40,62 Kč/l) jsou vynechány. Jde o výběr stanic, ne o úplný přehled sítě. EuroOil oficiální ceník nezveřejňuje.",
    "order": 5,
    "sources": [
     {
@@ -1090,7 +1103,7 @@
     }
    ],
    "status": "secondary",
-   "verifiedAt": "2026-12-15"
+   "verifiedAt": "2026-12-16"
   }
  ]
 }
