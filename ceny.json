@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16",
+ "updatedAt": "2026-12-17",
  "operators": [
   {
    "id": "pre",
@@ -357,7 +357,7 @@
     }
    ],
    "validFrom": "2026-11-01",
-   "verifiedAt": "2026-12-16"
+   "verifiedAt": "2026-12-17"
   },
   {
    "id": "eon",
@@ -937,14 +937,14 @@
   {
    "id": "strop",
    "diesel": {
-    "p": 40.62
+    "p": 40.27
    },
    "kind": "cap",
    "name": "Cenový strop MF",
    "natural95": {
-    "p": 39.13
+    "p": 38.8
    },
-   "note": "Ministerstvo financí stanovilo maximální přípustné ceny platné 16. 12. 2026: 39,13 Kč/l (benzin) a 40,62 Kč/l (nafta). Podle rozhodnutí vlády regulace trvá do 31. 12. 2026, maximální marže je 2,50 Kč/l. Průměr v ČR podle CCS (ČTK, 10. 12. 2026): Natural 95 37,83 Kč/l, nafta 41,33 Kč/l.",
+   "note": "Ministerstvo financí stanovilo maximální přípustné ceny platné 17. 12. 2026: 38,80 Kč/l (benzin) a 40,27 Kč/l (nafta). Podle rozhodnutí vlády regulace trvá do 31. 12. 2026, maximální marže je 2,50 Kč/l. Průměr v ČR podle CCS (ČTK, 10. 12. 2026): Natural 95 37,83 Kč/l, nafta 41,33 Kč/l.",
    "order": 0,
    "sources": [
     {
@@ -980,9 +980,9 @@
      "url": "https://auto-mania.cz/ceny-benzinu-a-nafty-v-listopadu-klesaly-ceska-vlada-presto-nechava-regulaci-v-platnosti-az-do-konce-roku/"
     }
    ],
-   "validFrom": "2026-12-16",
-   "validTo": "2026-12-16",
-   "verifiedAt": "2026-12-16"
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-17",
+   "verifiedAt": "2026-12-17"
   },
   {
    "id": "shell",
